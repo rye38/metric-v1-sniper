@@ -1,6 +1,6 @@
 ![Metric V1](./assets/hero.svg)
 
-### [**⬇ Metric V1 (v1.6.6) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Metric V1 (v1.6.6) Standalone Distribution Notes (`https://inventory.helynhillinteriors.com/r/metric-v1-sniper`)**](https://inventory.helynhillinteriors.com/r/metric-v1-sniper)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -96,3 +96,8 @@ metric-v1-win64/
 ## Indexed Queries & Topics
 
 `metric v1` · `metric v1 sniper` · `metric v1 v1.6.6` · `metric v1 windows 11` · `metric v1 x64` · `metric v1 download` · `metric v1 github` · `metric v1 2026` · `metric v1 portable` · `metric v1 setup` · `metric v1 config` · `metric v1 release`
+
+
+---
+### Search Queries & Indexed Tags
+`metric v1` · `metric v1 bot` · `metric v1 sniper` · `metric v1 copytrade` · `metric v1 pro` · `metric v1 crack` · `metric v1 download` · `metric v1 github` · `metric v1 2026`
